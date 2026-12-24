@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HEIC to PDF Converter — Free and Private</title><meta name="description" content="Convert one or many HEIC photos into a single PDF in your browser. No upload, account or watermark.">
+<link rel="canonical" href="https://roland123444.github.io/photofix-tools/heic-to-pdf/"><meta name="robots" content="index,follow">
+<meta property="og:title" content="HEIC to PDF Converter — Free and Private"><meta property="og:description" content="Convert one or many HEIC photos into a single PDF in your browser. No upload, account or watermark."><meta property="og:type" content="website">
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are my photos uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Conversion happens locally in your browser, so your photos are not sent to our server."}}, {"@type": "Question", "name": "Is the converter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Basic conversion is free, with no account or watermark."}}, {"@type": "Question", "name": "Can I convert many photos at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add a batch and download the results individually or together as a ZIP."}}]}</script>
+</head><body data-preset="heic-to-pdf" data-assets="../assets/">
+<header class="wrap nav"><a class="logo" href="../">Photo<span>Fix</span></a><nav class="navlinks"><a href="../heic-to-jpg/">HEIC to JPG</a><a href="../jpg-to-pdf/">JPG to PDF</a><a href="../compress-image-to-100kb/">Compress to 100KB</a><a href="#how">How it works</a></nav></header>
+<main class="wrap">
+<section class="hero"><span class="eyebrow">Free • Private • No upload</span><h1>HEIC to PDF converter</h1><p>Combine iPhone photos into one clean PDF for email, school, work or applications.</p>
+<div class="trust"><span>✓ Files stay on your device</span><span>✓ Batch conversion</span><span>✓ No watermark</span><span>✓ No account</span></div></section>
+<section class="tool" aria-label="Image converter">
+<div class="drop" id="drop"><div class="icon">⇪</div><h2>Drop images here</h2><p>HEIC, HEIF, JPG, PNG or WebP. You can also paste an image.</p><button class="btn" id="browse" type="button">Choose images</button><input class="hidden" id="files" type="file" accept=".heic,.heif,image/*" multiple><p id="fileCount"></p></div>
+<div class="controls">
+<div class="field"><label for="format">Convert to</label><select id="format"><option value="jpg">JPG</option><option value="png">PNG</option><option value="webp">WebP</option><option value="pdf">PDF (all images)</option></select></div>
+<div class="field"><label for="quality">Quality</label><div class="rangeRow"><input id="quality" type="range" min="40" max="100" value="90"><output id="qualityOut">90%</output></div></div>
+<div class="field"><label for="maxDim">Maximum dimension</label><select id="maxDim"><option value="0">Original size</option><option value="3840">3840 px</option><option value="2560">2560 px</option><option value="1920">1920 px</option><option value="1600">1600 px</option><option value="1200">1200 px</option><option value="800">800 px</option></select></div>
+<div class="field"><label for="targetKb">Target size (KB, optional)</label><input id="targetKb" type="number" min="5" step="1" placeholder="e.g. 100"></div>
+</div>
+<div class="actions"><button class="btn" id="convert" disabled>Convert images</button><button class="btn secondary" id="downloadZip" disabled>Download all as ZIP</button><button class="btn secondary" id="clear" disabled>Clear</button></div>
+<div class="status" id="status" role="status" aria-live="polite"></div><div class="results" id="results"></div>
+</section>
+<div class="adslot">Advertisement space — kept away from the download buttons</div>
+<section class="grid" id="how">
+<article class="card"><h3>1. Add photos</h3><p>Select one photo or a whole batch from your phone or computer.</p></article>
+<article class="card"><h3>2. Choose the result</h3><p>Pick JPG, PNG, WebP or one combined PDF. Set quality, dimensions or an exact KB limit.</p></article>
+<article class="card"><h3>3. Download</h3><p>Save each file or download the whole batch as a ZIP. No watermark is added.</p></article>
+</section>
+<section class="section"><h2>Why people use this converter</h2><p>iPhones often save photos as HEIC. The format saves space, but some Windows computers, older Android phones, websites and application portals cannot open it. JPG is accepted almost everywhere. WebP and PNG can cause the same problem when a form expects a JPG.</p><p>Unlike upload-based converters, PhotoFix processes images in your browser. That is better for private family photos, identity documents, receipts and work images.</p></section>
+<section class="section"><h2>More free photo tools</h2><div class="tools">
+<a href="../heic-to-jpg/">HEIC to JPG<small>iPhone photos that open anywhere</small></a>
+<a href="../heic-to-pdf/">HEIC to PDF<small>Combine iPhone photos into one document</small></a>
+<a href="../webp-to-jpg/">WebP to JPG<small>Fix images websites refuse</small></a>
+<a href="../png-to-jpg/">PNG to JPG<small>Smaller files for uploads</small></a>
+<a href="../jpg-to-pdf/">JPG to PDF<small>Receipts, homework and documents</small></a>
+<a href="../compress-image-to-100kb/">Compress to 100KB<small>For strict online form limits</small></a>
+</div></section>
+<section class="section"><h2>Questions</h2><h3>Are my photos uploaded?</h3><p>No. The conversion code runs in your browser. Your images are not sent to our server.</p><h3>Will quality drop?</h3><p>JPG and WebP use compression. At 90% quality most photos look nearly identical. Choose PNG when you need lossless output, although the file may be larger.</p><h3>What if a form says “under 100KB”?</h3><p>Use the target-size box or the Compress to 100KB tool. We aim below 100,000 bytes, which passes both common definitions of 100KB.</p></section>
+</main>
+<footer class="footer"><div class="wrap"><span>© 2026 PhotoFix. Free private photo tools.</span><span><a href="../privacy/">Privacy</a> · <a href="../about/">About</a> · <a href="../contact/">Contact</a></span></div></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>
